@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\dhars\Documents\DARSHAN_RAJ_ASSESSMENT_001\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+233555739.index
+2919692889.index

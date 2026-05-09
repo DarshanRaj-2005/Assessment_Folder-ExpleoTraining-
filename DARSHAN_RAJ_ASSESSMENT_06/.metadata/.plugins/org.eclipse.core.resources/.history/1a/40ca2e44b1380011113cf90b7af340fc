@@ -1,0 +1,10 @@
+package org.expleo.selenium_assessment;
+
+public class Navigation_ProductHandling {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

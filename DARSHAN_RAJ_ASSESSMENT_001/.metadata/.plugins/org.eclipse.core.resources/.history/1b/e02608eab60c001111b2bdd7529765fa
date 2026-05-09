@@ -1,0 +1,51 @@
+package java_Technical_Assessment;
+
+import java.util.*;
+
+/*No of Participants: 10 
+Token Number for 10 participants: 
+[1234, 2345, 3456, 4567, 7891, 1000, 1200, 9999, 7777, 1224] 
+First Prize is to token: 7891 
+Second Prize is to token: 2345 
+Third Prize is to token: 1200 */
+
+public class Problem_001 {
+
+	public static void main(String[] args) {
+
+		Scanner sc = new Scanner(System.in);
+
+		System.out.print("No of Participants: ");
+		int n = sc.nextInt();
+		sc.nextLine();
+
+		int arr[] = new int[n];
+
+		System.out.println("Enter " + n + " token numbers separated by space:");
+		String[] tokens = sc.nextLine().split(" ");
+
+		for (int i = 0; i < n; i++) {
+			arr[i] = Integer.parseInt(tokens[i]);
+		}
+
+		for (int i = 0; i < n; i++) {
+			int num = arr[i];
+			int sum = 0;
+			
+			while (num > 0) {
+				int digit = num % 10;
+				sum += digit;
+				num /= 10;
+			}
+
+			if (sum == 7) {
+				System.out.println("First Prize is to token: " + arr[i]);
+			} else if (sum == 5) {
+				System.out.println("Second Prize is to token: " + arr[i]);
+			} else if (sum == 3) {
+				System.out.println("Third Prize is to token: " + arr[i]);
+			}
+		}
+		sc.close();
+	}
+}

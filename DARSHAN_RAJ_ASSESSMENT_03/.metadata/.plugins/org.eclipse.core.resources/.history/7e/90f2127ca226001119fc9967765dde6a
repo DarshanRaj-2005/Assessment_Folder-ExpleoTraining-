@@ -1,0 +1,51 @@
+package assesment03;
+import java.util.Set;
+import java.util.TreeSet;
+import java.util.Scanner;
+
+class Product {
+	int productid;
+	String productName;
+	String productcategory;
+	double productprice;
+	double productdiscount;
+	int productquantity;
+	
+	Product(int productid,String productName,String productcategory
+			,double productprice,double productdiscount,int productquantity){
+		this.productid = productid;
+		this.productName = productName;
+		this.productcategory = productcategory;
+		this.productprice = productprice;
+		this.productdiscount = productdiscount;
+		this.productquantity = productquantity;
+	}
+
+}
+public class Prob004 {
+
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		Set<Product> products = new TreeSet<>();
+		
+		Product p = null;
+		products.add(new Product(101,"iphone10","Mobile",200000.0,0.2,2));
+		products.add(new Product(102,"dell","Laptop",20000.0,0.3,4));
+		products.add(new Product(103,"iphone13","Mobile",100000.0,0.5,1));
+		products.add(new Product(104,"Lenovo","Laptop",700000.0,0.8,3));
+		products.add(new Product(105,"iphone12","Mobile",500000.0,0.5,6));
+		
+		System.out.println("1. Sort by Id \r\n"
+				+ "2. List Mobiles with price more than 40000 \r\n"
+				+ "3. Exit \r\n"
+				+ "Enter the option for sorting: ");
+		int choice = sc.nextInt();
+		
+		if(choice == 1) {
+			System.out.println(products);
+		}
+		
+	}
+
+}
